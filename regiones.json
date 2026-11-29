@@ -3,6 +3,20 @@
  "version": 1,
  "regiones": [
   {
+   "id": "rdlp",
+   "nombre": "Río de la Plata y Delta",
+   "zona": "Argentina y Uruguay",
+   "archivo": "regiones/rdlp.vigia",
+   "bytes": 1601268,
+   "fecha": "2026-11-29 12:59",
+   "limites": [
+    -3525000,
+    -5950000,
+    -3350000,
+    -5600000
+   ]
+  },
+  {
    "id": "uy",
    "nombre": "Costa de Uruguay",
    "zona": "Montevideo a Chuy",

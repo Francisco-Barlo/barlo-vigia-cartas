@@ -6,7 +6,7 @@ Las cartas que usa la app **Barlo Vigía** (alarma de fondeo para Android), por 
 
 ## Las regiones
 
-El Río de la Plata y Delta viene adentro de la app. Las demás están en [`regiones/`](regiones), una por archivo (`<región>.vigia`), y la lista en [`regiones.json`](regiones.json) (región, tamaño, fecha y límites). Cada archivo `.vigia` junta:
+El Río de la Plata y Delta viene adentro de la app y también está acá (`rdlp.vigia`), para actualizarlo sin una versión nueva de la app: la app usa la más nueva de las dos. Las regiones están en [`regiones/`](regiones), una por archivo (`<región>.vigia`), y la lista en [`regiones.json`](regiones.json) (región, tamaño, fecha y límites). Cada archivo `.vigia` junta:
 
 - `indice.json`: la región, sus límites, la cuadrícula de bloques, las fuentes y el aviso;
 - `b_<lat>_<lon>.json.gz`: un bloque de ¼ de grado (tierra, costa, orillas, arroyos, señales, naufragios, rocas, obstrucciones, plataformas con luz, cables y caños submarinos, y nombres); la cuadrícula es la misma en todas las regiones, así se juntan donde se pisan;
