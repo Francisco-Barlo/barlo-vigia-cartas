@@ -1,0 +1,62 @@
+{
+ "formato": "vigia-regiones",
+ "version": 1,
+ "regiones": [
+  {
+   "id": "uy",
+   "nombre": "Costa de Uruguay",
+   "zona": "Montevideo a Chuy",
+   "archivo": "regiones/uy.vigia",
+   "bytes": 989977,
+   "fecha": "2026-11-28",
+   "limites": [
+    -3525000,
+    -5625000,
+    -3350000,
+    -5300000
+   ]
+  },
+  {
+   "id": "rios",
+   "nombre": "Ríos Paraná y Uruguay",
+   "zona": "Paraná hasta Santa Fe y Uruguay hasta Salto",
+   "archivo": "regiones/rios.vigia",
+   "bytes": 4697849,
+   "fecha": "2026-11-28",
+   "limites": [
+    -3400000,
+    -6100000,
+    -3100000,
+    -5750000
+   ]
+  },
+  {
+   "id": "bsas",
+   "nombre": "Costa bonaerense",
+   "zona": "Samborombón a Bahía Blanca y el río Negro",
+   "archivo": "regiones/bsas.vigia",
+   "bytes": 5385939,
+   "fecha": "2026-11-28",
+   "limites": [
+    -4125000,
+    -6375000,
+    -3500000,
+    -5650000
+   ]
+  },
+  {
+   "id": "patagonia",
+   "nombre": "Patagonia",
+   "zona": "Golfo San Matías a Ushuaia",
+   "archivo": "regiones/patagonia.vigia",
+   "bytes": 6757657,
+   "fecha": "2026-11-29",
+   "limites": [
+    -5550000,
+    -7000000,
+    -4050000,
+    -6275000
+   ]
+  }
+ ]
+}
