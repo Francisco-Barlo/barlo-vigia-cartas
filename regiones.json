@@ -7,8 +7,8 @@
    "nombre": "Río de la Plata y Delta",
    "zona": "Argentina y Uruguay",
    "archivo": "regiones/rdlp.vigia",
-   "bytes": 1679714,
-   "fecha": "2026-12-01 20:49",
+   "bytes": 1679358,
+   "fecha": "2026-12-01 21:29",
    "limites": [
     -3525000,
     -5950000,
@@ -21,8 +21,8 @@
    "nombre": "Costa de Uruguay",
    "zona": "Montevideo a Chuy",
    "archivo": "regiones/uy.vigia",
-   "bytes": 993121,
-   "fecha": "2026-12-01 20:49",
+   "bytes": 993123,
+   "fecha": "2026-12-01 21:29",
    "limites": [
     -3525000,
     -5625000,
@@ -36,7 +36,7 @@
    "zona": "Paraná hasta Santa Fe y Uruguay hasta Salto",
    "archivo": "regiones/rios.vigia",
    "bytes": 4720945,
-   "fecha": "2026-12-01 20:49",
+   "fecha": "2026-12-01 21:29",
    "limites": [
     -3400000,
     -6100000,
@@ -49,8 +49,8 @@
    "nombre": "Costa bonaerense",
    "zona": "Samborombón a Bahía Blanca y el río Negro",
    "archivo": "regiones/bsas.vigia",
-   "bytes": 5391613,
-   "fecha": "2026-12-01 20:49",
+   "bytes": 5391659,
+   "fecha": "2026-12-01 21:29",
    "limites": [
     -4125000,
     -6375000,
@@ -63,8 +63,8 @@
    "nombre": "Patagonia",
    "zona": "Golfo San Matías a Ushuaia",
    "archivo": "regiones/patagonia.vigia",
-   "bytes": 6772448,
-   "fecha": "2026-12-01 20:49",
+   "bytes": 6772434,
+   "fecha": "2026-12-01 21:29",
    "limites": [
     -5550000,
     -7000000,
