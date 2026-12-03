@@ -14,7 +14,8 @@
     -5950000,
     -3350000,
     -5600000
-   ]
+   ],
+   "sha256": "6f0556852d596446c161a4b1254a7b41c7289d13e84f5ce568aed4a815fb7fba"
   },
   {
    "id": "uy",
@@ -28,7 +29,8 @@
     -5625000,
     -3350000,
     -5300000
-   ]
+   ],
+   "sha256": "5085aa472bc44f4de4f1e2a149238b01285992dc8655ee9c52417031406d7f13"
   },
   {
    "id": "rios",
@@ -42,7 +44,8 @@
     -6100000,
     -3100000,
     -5750000
-   ]
+   ],
+   "sha256": "38f5d998b8e855e468effaa763d7ac8e1994780261b34ac8a8a33d192f6cfe7c"
   },
   {
    "id": "bsas",
@@ -56,7 +59,8 @@
     -6375000,
     -3500000,
     -5650000
-   ]
+   ],
+   "sha256": "10d6cbc1fbf0b0492f6f091441e5a16005a3ed460b0047cc7fbe5ac84b14f088"
   },
   {
    "id": "patagonia",
@@ -70,7 +74,53 @@
     -7000000,
     -4050000,
     -6275000
+   ],
+   "sha256": "4b630e69a26ab36811484a566df3c7fb39984fa3e12c85e898985eefd4fcc1df"
+  }
+ ],
+ "arbol": [
+  {
+   "id": "america",
+   "nombre": "América",
+   "zonas": [
+    {
+     "id": "norte",
+     "nombre": "Norte",
+     "cartas": []
+    },
+    {
+     "id": "central",
+     "nombre": "Central y Caribe",
+     "cartas": []
+    },
+    {
+     "id": "sur",
+     "nombre": "Sur",
+     "cartas": [
+      "rdlp",
+      "uy",
+      "rios",
+      "bsas",
+      "patagonia"
+     ]
+    }
    ]
+  },
+  {
+   "id": "europa",
+   "nombre": "Europa"
+  },
+  {
+   "id": "africa",
+   "nombre": "África"
+  },
+  {
+   "id": "asia",
+   "nombre": "Asia"
+  },
+  {
+   "id": "oceania",
+   "nombre": "Oceanía"
   }
  ]
 }
